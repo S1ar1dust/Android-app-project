@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuActionPokemon"
+        android:title="@string/pokemon"
+        app:showAsAction="never|withText"
+        />
+
+    <item
+        android:id="@+id/menuActionSWU"
+        android:title="@string/star_war_unlimited"
+        app:showAsAction="never|withText"
+        />
+
+</menu>

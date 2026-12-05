@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="40sp"
+    android:orientation="vertical"
+    tools:context=".PokemonAddCardFragment">
+
+    <Button
+        android:id="@+id/btnAddPokeCardAuto"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="10sp"
+        android:textSize="20sp"
+        android:text="Search and add Pokemon card Via API"/>
+
+    <Button
+        android:id="@+id/btnAddPokemonManual"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="10sp"
+        android:textSize="20sp"
+        android:text="Add Pokemon Manually"/>
+
+    <Button
+        android:id="@+id/btnAddTrainerManual"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="10sp"
+        android:textSize="20sp"
+        android:text="Add Trainer Manually"/>
+
+    <Button
+        android:id="@+id/btnAddEnergyManual"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="10sp"
+        android:textSize="20sp"
+        android:text="Add Energy Manually"/>
+
+    <Button
+        android:id="@+id/btnAddCardReturn"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="10sp"
+        android:textSize="20sp"
+        android:text="Go Back"/>
+
+</LinearLayout>

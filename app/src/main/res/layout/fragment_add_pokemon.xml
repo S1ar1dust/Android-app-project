@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray"
+    tools:context=".AddPokemon">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/required_inputs"
+            android:textColor="@color/requiredRed"
+            android:gravity="center_horizontal"
+            android:layout_margin="10sp"
+            android:textSize="15sp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/name"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/type"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <Spinner
+                android:id="@+id/AddPokemonType"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/elements"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxGrass"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/grass"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxFire"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fire"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxWater"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/water"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxLightning"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lightning"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxFighting"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fighting"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxPsychic"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/psychic"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxDarkness"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/darkness"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxMetal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/metal"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxDragon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/dragon"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxFairy"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fairy"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+
+                    <CheckBox
+                        android:id="@+id/AddPokemonchkbxColorless"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/colorless"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonHP"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hp"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonAttackAbility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/attack_ability"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/weakness"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <Spinner
+                android:id="@+id/AddPokemonWeakness"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/resistance"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <Spinner
+                android:id="@+id/AddPokemonResistance"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/retreat"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <Spinner
+                android:id="@+id/AddPokemonRetreat"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonSet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/set_abbreviated_required"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonSetNum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/set_card_number_required"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rarity"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <Spinner
+                android:id="@+id/AddPokemonRarity"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/regulation_mark"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+
+            <Spinner
+                android:id="@+id/AddPokemonRegMark"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonArtist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/artist_name"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/AddPokemonImage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/image_url"
+                android:textColor="@color/white"
+                android:textSize="20sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_margin="20sp">
+
+            <Button
+                android:id="@+id/AddPokemonBtnCancel"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="10sp"
+                android:text="@string/cancel"/>
+
+            <Button
+                android:id="@+id/AddPokemonBtnAdd"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="10sp"
+                android:text="@string/add_pokemon_card"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

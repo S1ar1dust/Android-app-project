@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">The Card Bank</string>
+    <string name="collection">Collection</string>
+    <string name="home">Home</string>
+    <string name="decks">Decks</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="logo_image">logo_image</string>
+    <string name="tcg_logo">tcg_logo</string>
+    <string name="star_war_unlimited">Star War Unlimited</string>
+    <string name="pokemon">Pokemon</string>
+
+    <!-- Strings for card input text -->
+    <string name="required_inputs">Required inputs *</string>
+    <string name="name">Name <font color='#FF0000'>*</font></string>
+    <string name="type">Type <font color='#FF0000'>*</font></string>
+    <string name="card_text_trainer">Card Text <font color='#FF0000'>*</font></string>
+    <string name="card_text_energy">Card Text</string>
+    <string name="attack_ability">Attacks/Abilites <font color='#FF0000'>*</font></string>
+    <string name="elements">Elements <font color='#FF0000'>*</font></string>
+    <string name="hp">HP <font color='#FF0000'>*</font></string>
+    <string name="weakness">Weakness <font color='#FF0000'>*</font></string>
+    <string name="resistance">Resistance <font color='#FF0000'>*</font></string>
+    <string name="retreat">Retreat <font color='#FF0000'>*</font></string>
+    <string name="set_card_number_required">Set Card Number <font color='#FF0000'>*</font></string>
+    <string name="set_abbreviated_required">Set (Abbreviated) <font color='#FF0000'>*</font></string>
+    <string name="set_card_number_notRequired">Set Card Number</string>
+    <string name="set_abbreviated_notRequired">Set (Abbreviated)</string>
+    <string name="rarity">Rarity</string>
+    <string name="artist_name">Artist Name</string>
+    <string name="regulation_mark">Regulation Mark</string>
+    <string name="image_url">Image URL <font color='#FF0000'>*</font></string>
+
+    <!-- Strings for card input buttons -->
+    <string name="cancel">Cancel</string>
+    <string name="add_trainer_card">Add Trainer Card</string>
+    <string name="add_energy_card">Add Energy Card</string>
+    <string name="add_pokemon_card">Add Pokemon Card</string>
+
+    <!-- Strings for Pokemon card elements -->
+    <string name="colorless">Colorless</string>
+    <string name="fairy">Fairy</string>
+    <string name="dragon">Dragon</string>
+    <string name="metal">Metal</string>
+    <string name="darkness">Darkness</string>
+    <string name="psychic">Psychic</string>
+    <string name="fighting">Fighting</string>
+    <string name="lightning">Lightning</string>
+    <string name="water">Water</string>
+    <string name="fire">Fire</string>
+    <string name="grass">Grass</string>
+</resources>
